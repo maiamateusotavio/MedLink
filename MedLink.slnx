@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/tests/" />
+  <Project Path="MedLink.Api/MedLink.Api.csproj" />
+  <Project Path="MedLink.Application/MedLink.Application.csproj" />
+  <Project Path="MedLink.Domain/MedLink.Domain.csproj" />
+  <Project Path="MedLink.Infrastructure/MedLink.Infrastructure.csproj" />
+</Solution>
